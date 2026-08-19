@@ -17,5 +17,7 @@ h1{
 }
 .caja{
     border-style: solid;
-    bord
+}
+img{
+    border-radius: 20%;
 }
